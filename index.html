@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tempo · Таймер фокуса</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header><b>Tempo</b><span>Таймер фокуса</span></header>
+    <main>
+      <h1>Таймер фокуса</h1>
+      <p class="desc">
+        Настрой учебный интервал и время отдыха. Таймер учитывает время в
+        фоновой вкладке.
+      </p>
+      <div class="box center">
+        <h2 id="phase"></h2>
+        <div class="num"></div>
+        <progress></progress>
+      </div>
+      <form>
+        <label
+          >Работа, мин<input
+            min="1"
+            max="120"
+            type="number"
+            value="25"
+            required /></label
+        ><label
+          >Пауза, мин<input
+            min="1"
+            max="60"
+            type="number"
+            value="5"
+            required /></label
+        ><button>Применить</button>
+      </form>
+      <div class="line">
+        <button id="run">Старт</button
+        ><button id="skip" class="secondary">Следующий этап</button
+        ><button id="reset" class="secondary">Сброс</button>
+      </div>
+    </main>
+    <footer>
+      Нуржигит Нурдинов<a href="https://github.com/tuheguhuh369-art">GitHub</a>
+    </footer>
+    <script src="./app.js"></script>
+  </body>
+</html>
